@@ -36,7 +36,7 @@
     * Automated -> playwright test 
   * Importance/Urgency: Mid 
   * Estimated Effort: Few hours (1-2 hours)
-  * Story Points:
+  * Story Points: 8
   * Acceptance Criteria: 
     * easily accessible from the homepage 
     * written in plain language that is easy for avg user to understand 
@@ -44,11 +44,11 @@
 * As a website user, I want to be informed about the cookies used on the website and be given the option to accept or reject them 
   * Epic #: 1
   * Measurable Task:  
-    * Manually -> visiting the website and seeing if there is a popup
+    * Manually -> visiting the website and seeing if there is a pop-up
     * Automated -> playwright test -> click the agree button on the popup
   * Importance/Urgency: High
   * Estimated Effort: Few hours (2-4 hours)
-  * Story Points:
+  * Story Points: 13
   * Acceptance Criteria: 
     * website displays clear and prominent notice (popup) informing users about the use of cookies 
     * provide a link to the privacy policy 
@@ -61,7 +61,7 @@
     * Automated -> using a GDPR compliance checker tool
   * Importance/Urgency: High
   * Estimated Effort: Few hours (2-4 hours)
-  * Story Points:
+  * Story Points: 8
   * Acceptance Criteria: 
     * thoroughly reviewed the GDPR guidelines and is familiar with all relevant requirements 
     * implemented all necessary changes to make sure the website complies with GDPR guidelines.
@@ -73,30 +73,30 @@
     * Automated -> playwright test 
   * Importance/Urgency: High
   * Estimated Effort: A few hours to a day 
-  * Story Points:
+  * Story Points: 13
   * Acceptance Criteria: 
     * website displays a clear notice informing users about the use of cookies and other data collection methods 
     * provides a mechanism for users to withdraw their consent to the use of cookies and other data collection methods at any time 
 
-* As a website owner, I want to ensure that data subjects can easily exercise their rights, such as the right to be forgotten or the right to access their data, so that we can demonstrate compliance with GDPR
+* As a website owner, I want to ensure that data subjects can easily exercise their rights, such as the right to be forgotten or the right to access their data so that we can demonstrate compliance with GDPR
   * Epic #: 4
   * Measurable Task:  
     * Manually -> check for policy stating this 
   * Importance/Urgency: Med/High
   * Estimated Effort: Few hours (1-2 hours)
-  * Story Points:
+  * Story Points: 8
   * Acceptance Criteria: 
     * clear communication on the website regarding the data subjects’ rights under GDPR, including the right to be forgotten and the right to access their data
     * regular review of the website’s compliance with GDPR and the effectiveness of the mechanism for data subjects to exercise their rights. 
 
-* As a website owner, I was to track user behavior on my website using Google Analytics, so I can improve my website and provide a better user experience. 
+* As a website owner, I want to track user behavior on my website using Google Analytics, so I can improve my website and provide a better user experience. 
   * Epic #: 2
   * Measurable Task:  
     * Manually -> verifying that Google Analytics tracking code is implemented correctly or reviewing and analyzing the data collected by Google Analytics
     * Automated -> using Playwright to simulate user behavior on the website and ensure that the Google Analytics tracking code is firing correctly
   * Importance/Urgency: Med/High
   * Estimated Effort: 1-3 days 
-  * Story Points:
+  * Story Points: 13
   * Acceptance Criteria: 
     * Google Analytics is implemented correctly 
     * Website owner has access to a Google Analytics account  
@@ -109,7 +109,7 @@
     * Automated -> using Playwright to perform a crawl of the website and identify technical issues 
   * Importance/Urgency: High
   * Estimated Effort: 1-2 days 
-  * Story Points:
+  * Story Points: 8
   * Acceptance Criteria: 
     * identified a list of key performance indicators and ranking factors to use as benchmarks for the SEO audit 
     * performed a crawl of the website to identify technical issues such as broken links, missing tags, and slow-loading pages  
@@ -122,7 +122,7 @@
     * Automated -> use Playwright to simulate user behavior and identify keyword opportunities
   * Importance/Urgency: Med
   * Estimated Effort: 1-3 days 
-  * Story Points:
+  * Story Points: 8
   * Acceptance Criteria: 
     * identified a list of high-level topics and themes that are relevant to their website’s products or services 
     * prioritized the list of keywords based on their relevance to the website, the amount of traffic they generate, and their level of difficulty 
@@ -135,7 +135,7 @@
     * Automated -> use Playwrite to simulate user behavior and identify on-page optimization opportunities
   * Importance/Urgency: Med
   * Estimated Effort: 1-2 days 
-  * Story Points:
+  * Story Points: 8
   * Acceptance Criteria: 
     * identified a list of target keywords based on their relevance to the website’s services and their potential to generate traffic 
     * reviewed the website’s content and structure to identify opportunities to optimize existing content and structure new content around target keywords   
@@ -148,7 +148,7 @@
     * Automated -> Playwright to simulate user behavior and track user engagement
   * Importance/Urgency: Med
   * Estimated Effort: 1-2 days 
-  * Story Points:
+  * Story Points: 8
   * Acceptance Criteria: 
     * identified topics and themes for high-quality content that are relevant to the website’s target audience and align with the website’s overall goals and objectives 
     * tracked and analyzed user engagement and time-on-site metrics for each piece of content, and has made adjustments to the content and publishing schedule based on these metrics 
@@ -161,7 +161,7 @@
     * Automated -> use Playwright to simulate user behavior and test the website’s performance and user experience under different conditions 
   * Importance/Urgency: Med
   * Estimated Effort: 1-3 days 
-  * Story Points:
+  * Story Points: 13
   * Acceptance Criteria: 
     * website has been optimized for fast page load times
     * optimized for search engines, with a clear and organized website structure  
@@ -174,7 +174,7 @@
     * Manually -> having users provide feedback 
   * Importance/Urgency: Med
   * Estimated Effort: 1-2 days 
-  * Story Points:
+  * Story Points: 3
   * Acceptance Criteria: 
     * Usability testing is conducted with a representative sample that is representative of how users interact with the website 
     * Feedback is analyzed and used to inform website design and functionality improvements 
